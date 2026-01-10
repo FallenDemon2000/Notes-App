@@ -21,8 +21,6 @@ import com.example.notesapp.presentation.NotesFloatingActionButton
 import com.example.notesapp.presentation.viewmodel.NotesViewModel
 import org.koin.androidx.compose.koinViewModel
 
-const val HOME_SCREEN_ROUTE = "home-screen"
-
 @Composable
 @OptIn(ExperimentalMaterial3Api::class)
 fun HomeScreen() {

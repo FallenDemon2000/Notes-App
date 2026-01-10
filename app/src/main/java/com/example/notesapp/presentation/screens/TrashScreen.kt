@@ -11,8 +11,6 @@ import com.example.notesapp.presentation.NoteLazyList
 import com.example.notesapp.presentation.viewmodel.DeletedNotesViewModel
 import org.koin.androidx.compose.koinViewModel
 
-const val DELETED_NOTES_SCREEN_ROUTE = "trash-screen"
-
 @Composable
 fun TrashScreen() {
     val viewModel = koinViewModel<DeletedNotesViewModel>()

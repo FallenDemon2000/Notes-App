@@ -1,6 +1,8 @@
 package com.example.notesapp
 
+import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.fillMaxSize
+import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.padding
 import androidx.compose.material3.Scaffold
 import androidx.compose.runtime.Composable
@@ -9,20 +11,32 @@ import androidx.navigation.NavHostController
 import androidx.navigation.compose.NavHost
 import androidx.navigation.compose.composable
 import androidx.navigation.compose.rememberNavController
-import com.example.notesapp.presentation.screens.DELETED_NOTES_SCREEN_ROUTE
-import com.example.notesapp.presentation.screens.TrashScreen
-import com.example.notesapp.presentation.screens.HOME_SCREEN_ROUTE
+import com.example.notesapp.presentation.NotesTabNavigation
 import com.example.notesapp.presentation.screens.HomeScreen
+import com.example.notesapp.presentation.screens.Screens
+import com.example.notesapp.presentation.screens.TrashScreen
 
 @Composable
-fun NotesAppScaffold() {
-    Scaffold {
-        AppNavHost(
-            navController = rememberNavController(),
+fun NotesAppScaffold(modifier: Modifier = Modifier) {
+    val navController = rememberNavController()
+
+    Scaffold(modifier = modifier) { paddingValues ->
+        Column(
             modifier = Modifier
                 .fillMaxSize()
-                .padding(it),
-        )
+                .padding(paddingValues),
+        ) {
+            NotesTabNavigation(
+                navController = navController,
+                modifier = Modifier.fillMaxWidth(),
+            )
+            AppNavHost(
+                navController = navController,
+                modifier = Modifier
+                    .weight(1f)
+                    .fillMaxWidth(),
+            )
+        }
     }
 }
 
@@ -33,13 +47,13 @@ private fun AppNavHost(
 ) {
     NavHost(
         navController = navController,
-        startDestination = DELETED_NOTES_SCREEN_ROUTE,
+        startDestination = Screens.HOME.route,
         modifier = modifier,
     ) {
-        composable(HOME_SCREEN_ROUTE) {
+        composable(Screens.HOME.route) {
             HomeScreen()
         }
-        composable(DELETED_NOTES_SCREEN_ROUTE) {
+        composable(Screens.TRASH.route) {
             TrashScreen()
         }
     }
