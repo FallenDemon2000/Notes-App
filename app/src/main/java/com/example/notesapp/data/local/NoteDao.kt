@@ -11,11 +11,11 @@ import kotlinx.coroutines.flow.Flow
 @Dao
 interface NoteDao {
 
-    @Query("SELECT * FROM notes ORDER BY date DESC")
+    @Query("SELECT * FROM notes WHERE isDeleted = 0 ORDER BY date DESC")
     fun getAllNotes(): Flow<List<Note>>
 
-    @Query("SELECT * FROM notes WHERE id = :id")
-    fun getNoteById(id: Int?): Flow<Note?>
+    @Query("SELECT * FROM notes WHERE isDeleted = 1 ORDER BY date DESC")
+    fun getDeletedNotes(): Flow<List<Note>>
 
     @Insert
     suspend fun addNote(note: Note)
