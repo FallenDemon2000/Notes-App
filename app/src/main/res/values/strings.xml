@@ -4,6 +4,9 @@
     <string name="note_title">Title</string>
     
     <!-- Icons Content Descriptions -->
+    <string name="home_screen_icon">Home Screen Icon</string>
+    <string name="trash_screen_icon">Trash Screen Icon</string>
+
     <string name="add_icon">Add Icon Button</string>
     <string name="delete_icon">Delete Icon Button</string>
     <string name="restore_icon">Restore Icon Button</string>
