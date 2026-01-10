@@ -8,15 +8,11 @@ import kotlinx.coroutines.flow.flow
 class RemoteNoteRepository(
     private val apiService: NoteApiService,
 ) : NoteRepository {
-    override fun getAllNotes(): Flow<List<Note>> = flow {
-        val notes = apiService.getAllNotes()
-        emit(notes)
-    }
+    override fun getAllNotes(): Flow<List<Note>> =
+        flow { emit(apiService.getAllNotes()) }
 
-    override fun getNoteById(id: Int): Flow<Note?> = flow {
-        val note = apiService.getNoteById(id)
-        emit(note)
-    }
+    override fun getDeletedNotes(): Flow<List<Note>> =
+        flow { emit(apiService.getDeletedNotes()) }
 
     override suspend fun addNote(note: Note) {
         apiService.addNote(note)
