@@ -7,6 +7,7 @@ import com.example.notesapp.data.local.NoteDatabase
 import com.example.notesapp.data.remote.NoteApiService
 import com.example.notesapp.data.repository.NoteRepository
 import com.example.notesapp.data.repository.RemoteNoteRepository
+import com.example.notesapp.presentation.viewmodel.DeletedNotesViewModel
 import com.example.notesapp.presentation.viewmodel.NotesViewModel
 import org.koin.android.ext.koin.androidContext
 import org.koin.androidx.viewmodel.dsl.viewModel
@@ -43,6 +44,5 @@ val localStoreModule = module {
 
 val uiModule = module {
     viewModel { NotesViewModel(get()) }
-    // viewModel { NoteDetailViewModel(get(), get()) }
-    // viewModel { ThemeViewModel(get()) }
+    viewModel { DeletedNotesViewModel(get<NoteRepository>()) }
 }
