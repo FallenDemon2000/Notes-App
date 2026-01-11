@@ -47,7 +47,7 @@ fun HomeScreen() {
             onClick = { showBottomSheet = true },
             modifier = Modifier
                 .align(Alignment.BottomEnd)
-                .padding(16.dp)
+                .padding(16.dp),
         )
 
         if (showBottomSheet) {
