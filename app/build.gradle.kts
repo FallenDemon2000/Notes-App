@@ -43,8 +43,6 @@ android {
 }
 
 dependencies {
-    testImplementation(project(":test-utils"))
-
     implementation(libs.androidx.core.ktx)
     implementation(libs.androidx.lifecycle.runtime.ktx)
     implementation(libs.androidx.activity.compose)
@@ -56,6 +54,9 @@ dependencies {
     implementation(libs.material.icons)
     implementation(libs.androidx.google.fonts)
     implementation(libs.androidx.compose.navigation)
+
+    // Test Implementation
+    testImplementation(project(":test-utils"))
     testImplementation(libs.junit)
     testImplementation(libs.turbine.testing)
     testImplementation(libs.kotlin.coroutine.test)

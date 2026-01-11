@@ -1,8 +1,8 @@
 package com.example.notesapp.data.repository
 
 import app.cash.turbine.test
-import com.example.test_utils.data.FakeNoteDao
-import com.example.test_utils.examples.NoteExamples
+import com.example.testutils.data.FakeNoteDao
+import com.example.testutils.examples.NoteExamples
 import kotlinx.coroutines.flow.flowOf
 import kotlinx.coroutines.test.runTest
 import org.junit.Assert.assertEquals
