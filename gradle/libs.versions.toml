@@ -4,6 +4,7 @@ androidxGoogleFonts = "1.9.0"
 composeNavigation = "2.7.5"
 detekt = "1.23.8"
 kotlin = "2.0.21"
+kotlin-coroutine-test = "1.10.2"
 ksp = "2.0.21-1.0.28"
 coreKtx = "1.10.1"
 junit = "4.13.2"
@@ -19,6 +20,7 @@ retrofit = "2.11.0"
 roomRuntime = "2.8.4"
 appcompat = "1.6.1"
 material = "1.10.0"
+turbine = "1.2.1"
 
 [libraries]
 androidx-core-ktx = { group = "androidx.core", name = "core-ktx", version.ref = "coreKtx" }
@@ -44,10 +46,12 @@ material-icons = { group = "androidx.compose.material", name = "material-icons-e
 koin-bom = { module = "io.insert-koin:koin-bom", version.ref = "koin" }
 koin-core = { module = "io.insert-koin:koin-core" }
 koin-compose = { module = "io.insert-koin:koin-androidx-compose" }
+kotlin-coroutine-test = { group = "org.jetbrains.kotlinx", name = "kotlinx-coroutines-test", version.ref = "kotlin-coroutine-test" }
 retrofit-core = { module = "com.squareup.retrofit2:retrofit", version.ref = "retrofit" }
 retrofit-converter-gson = { module = "com.squareup.retrofit2:converter-gson", version.ref = "retrofit" }
 androidx-appcompat = { group = "androidx.appcompat", name = "appcompat", version.ref = "appcompat" }
 material = { group = "com.google.android.material", name = "material", version.ref = "material" }
+turbine-testing = { group = "app.cash.turbine", name = "turbine", version.ref = "turbine" }
 
 [plugins]
 android-application = { id = "com.android.application", version.ref = "agp" }
