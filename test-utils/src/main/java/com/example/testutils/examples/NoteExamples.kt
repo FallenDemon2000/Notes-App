@@ -5,7 +5,7 @@ import com.example.notesapp.data.model.Note
 object NoteExamples {
     val shopList: Note
         get() = Note(
-            id = null,
+            id = 1,
             title = "Shop List",
             description = "Shop List",
             date = "Yesterday",
