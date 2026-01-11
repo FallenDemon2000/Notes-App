@@ -13,10 +13,8 @@ interface NoteApiService {
     @GET("notes")
     suspend fun getAllNotes(): List<Note>
 
-    @GET("notes/{id}")
-    suspend fun getNoteById(
-        @Path("id") id: Int,
-    ): Note?
+    @GET("notes")
+    suspend fun getDeletedNotes(): List<Note>
 
     @POST("notes")
     suspend fun addNote(

@@ -38,7 +38,7 @@ fun NoteLazyList(
                 val actions = mutableMapOf(NoteAction.DELETE to { onDeleteNote(note) })
                 if (note.isDeleted) actions[NoteAction.RESTORE] = { onRestoreNote(note) }
                 SwipeableSurface(
-                    actions = actions,
+                    actions = actions.toSortedMap(Comparator.reverseOrder()),
                     modifier = Modifier.fillMaxWidth(),
                 ) {
                     NoteCard(

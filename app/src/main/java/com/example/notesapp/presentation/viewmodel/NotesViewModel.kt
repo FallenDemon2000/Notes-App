@@ -24,20 +24,8 @@ class NotesViewModel(
 
     fun getAllNotes() {
         viewModelScope.launch {
-            noteRepository.getAllNotes().collect { repoNotes ->
-                _uiState.update { state ->
-                    state.copy(notes = repoNotes)
-                }
-            }
-        }
-    }
-
-    fun getNoteById(id: Int) {
-        viewModelScope.launch {
-            noteRepository.getNoteById(id).collect { repoNote ->
-                _uiState.update { state ->
-                    state.copy()
-                }
+            noteRepository.getAllNotes().collect { notes ->
+                _uiState.update { it.copy(notes = notes) }
             }
         }
     }
@@ -52,13 +40,6 @@ class NotesViewModel(
     fun updateNote(note: Note) {
         viewModelScope.launch {
             noteRepository.updateNote(note)
-            delay(250L)
-        }
-    }
-
-    fun deleteNote(note: Note) {
-        viewModelScope.launch {
-            noteRepository.deleteNote(note)
             delay(250L)
         }
     }

@@ -11,8 +11,8 @@ class LocalNoteRepository(
     override fun getAllNotes(): Flow<List<Note>> =
         noteDao.getAllNotes()
 
-    override fun getNoteById(id: Int): Flow<Note?> =
-        noteDao.getNoteById(id)
+    override fun getDeletedNotes(): Flow<List<Note>> =
+        noteDao.getDeletedNotes()
 
     override suspend fun addNote(note: Note) =
         noteDao.addNote(note)
