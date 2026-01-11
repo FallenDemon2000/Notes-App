@@ -1,4 +1,4 @@
-package com.example.notesapp.presentation.uistate
+package com.example.notesapp.presentation.ui.uistate
 
 import com.example.notesapp.data.model.Note
 

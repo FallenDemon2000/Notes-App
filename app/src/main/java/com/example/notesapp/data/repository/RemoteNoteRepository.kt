@@ -1,7 +1,7 @@
 package com.example.notesapp.data.repository
 
+import com.example.notesapp.data.ds.NoteApiService
 import com.example.notesapp.data.model.Note
-import com.example.notesapp.data.remote.NoteApiService
 import kotlinx.coroutines.flow.Flow
 import kotlinx.coroutines.flow.flow
 

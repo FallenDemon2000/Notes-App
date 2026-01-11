@@ -1,4 +1,4 @@
-package com.example.notesapp.presentation.screens
+package com.example.notesapp.presentation.ui.screens
 
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.fillMaxSize
@@ -15,9 +15,9 @@ import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.unit.dp
 import com.example.notesapp.data.model.Note
-import com.example.notesapp.presentation.ColorPickerBottomSheet
-import com.example.notesapp.presentation.NoteLazyList
-import com.example.notesapp.presentation.NotesFloatingActionButton
+import com.example.notesapp.presentation.ui.ColorPickerBottomSheet
+import com.example.notesapp.presentation.ui.NoteLazyList
+import com.example.notesapp.presentation.ui.NotesFloatingActionButton
 import com.example.notesapp.presentation.viewmodel.NotesViewModel
 import org.koin.androidx.compose.koinViewModel
 

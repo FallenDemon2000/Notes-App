@@ -1,4 +1,4 @@
-package com.example.notesapp.presentation.screens
+package com.example.notesapp.presentation.ui.screens
 
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.padding
@@ -7,7 +7,7 @@ import androidx.compose.runtime.collectAsState
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.unit.dp
 import com.example.notesapp.data.model.Note
-import com.example.notesapp.presentation.NoteLazyList
+import com.example.notesapp.presentation.ui.NoteLazyList
 import com.example.notesapp.presentation.viewmodel.DeletedNotesViewModel
 import org.koin.androidx.compose.koinViewModel
 
