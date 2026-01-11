@@ -60,10 +60,19 @@ dependencies {
     testImplementation(libs.junit)
     testImplementation(libs.turbine.testing)
     testImplementation(libs.kotlin.coroutine.test)
+    testImplementation(libs.roboletric)
+    testImplementation(libs.koin.test)
+    testImplementation(libs.koin.test.junit)
+    testImplementation(libs.mockk.testing)
+
+    // Android Test Implementation
     androidTestImplementation(libs.androidx.junit)
     androidTestImplementation(libs.androidx.espresso.core)
     androidTestImplementation(platform(libs.androidx.compose.bom))
     androidTestImplementation(libs.androidx.compose.ui.test.junit4)
+    androidTestImplementation(libs.mockk.android.testing)
+
+    // Debug Implementation
     debugImplementation(libs.androidx.compose.ui.tooling)
     debugImplementation(libs.androidx.compose.ui.test.manifest)
 

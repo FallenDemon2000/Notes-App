@@ -15,11 +15,13 @@ activityCompose = "1.8.0"
 composeBom = "2024.09.00"
 material3 = "1.4.0"
 material-icons = "1.7.8"
+mockk-testing = "1.14.7"
 koin = "3.5.0"
 retrofit = "2.11.0"
 roomRuntime = "2.8.4"
 appcompat = "1.6.1"
 material = "1.10.0"
+roboletric = "4.16"
 turbine = "1.2.1"
 
 [libraries]
@@ -43,12 +45,17 @@ androidx-room-compiler = { module = "androidx.room:room-compiler", version.ref =
 androidx-room-ktx = { module = "androidx.room:room-ktx", version.ref = "roomRuntime" }
 androidx-room-runtime = { module = "androidx.room:room-runtime", version.ref = "roomRuntime" }
 material-icons = { group = "androidx.compose.material", name = "material-icons-extended", version.ref = "material-icons" }
-koin-bom = { module = "io.insert-koin:koin-bom", version.ref = "koin" }
-koin-core = { module = "io.insert-koin:koin-core" }
-koin-compose = { module = "io.insert-koin:koin-androidx-compose" }
+mockk-testing = { group = "io.mockk", name = "mockk", version.ref = "mockk-testing"}
+mockk-android-testing = { group = "io.mockk", name = "mockk-android", version.ref = "mockk-testing"}
+koin-bom = { group = "io.insert-koin", name = "koin-bom", version.ref = "koin" }
+koin-core = { group = "io.insert-koin", name = "koin-core" }
+koin-compose = { group = "io.insert-koin", name = "koin-androidx-compose" }
+koin-test = { group = "io.insert-koin", name = "koin-test", version.ref = "koin" }
+koin-test-junit = { group = "io.insert-koin", name = "koin-test-junit4", version.ref = "koin" }
 kotlin-coroutine-test = { group = "org.jetbrains.kotlinx", name = "kotlinx-coroutines-test", version.ref = "kotlin-coroutine-test" }
 retrofit-core = { module = "com.squareup.retrofit2:retrofit", version.ref = "retrofit" }
 retrofit-converter-gson = { module = "com.squareup.retrofit2:converter-gson", version.ref = "retrofit" }
+roboletric = { group = "org.robolectric", name  = "robolectric", version.ref = "roboletric"}
 androidx-appcompat = { group = "androidx.appcompat", name = "appcompat", version.ref = "appcompat" }
 material = { group = "com.google.android.material", name = "material", version.ref = "material" }
 turbine-testing = { group = "app.cash.turbine", name = "turbine", version.ref = "turbine" }

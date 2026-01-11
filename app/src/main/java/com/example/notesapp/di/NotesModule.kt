@@ -43,6 +43,6 @@ val localStoreModule = module {
 }
 
 val uiModule = module {
-    viewModel { NotesViewModel(get()) }
+    viewModel { NotesViewModel(get<NoteRepository>()) }
     viewModel { DeletedNotesViewModel(get<NoteRepository>()) }
 }
