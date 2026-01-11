@@ -1,4 +1,4 @@
-package com.example.notesapp.data.remote
+package com.example.notesapp.data.ds
 
 import com.example.notesapp.data.model.Note
 import retrofit2.http.Body

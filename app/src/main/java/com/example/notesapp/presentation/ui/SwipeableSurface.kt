@@ -1,4 +1,4 @@
-package com.example.notesapp.presentation
+package com.example.notesapp.presentation.ui
 
 import androidx.compose.animation.core.Animatable
 import androidx.compose.foundation.gestures.detectHorizontalDragGestures

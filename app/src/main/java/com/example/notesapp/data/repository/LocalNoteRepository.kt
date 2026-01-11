@@ -1,7 +1,7 @@
-package com.example.notesapp.data.local
+package com.example.notesapp.data.repository
 
+import com.example.notesapp.data.ds.NoteDao
 import com.example.notesapp.data.model.Note
-import com.example.notesapp.data.repository.NoteRepository
 import kotlinx.coroutines.flow.Flow
 
 class LocalNoteRepository(

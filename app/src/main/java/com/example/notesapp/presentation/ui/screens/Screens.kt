@@ -1,4 +1,4 @@
-package com.example.notesapp.presentation.screens
+package com.example.notesapp.presentation.ui.screens
 
 import androidx.annotation.StringRes
 import androidx.compose.material.icons.Icons

@@ -11,10 +11,10 @@ import androidx.navigation.NavHostController
 import androidx.navigation.compose.NavHost
 import androidx.navigation.compose.composable
 import androidx.navigation.compose.rememberNavController
-import com.example.notesapp.presentation.NotesTabNavigation
-import com.example.notesapp.presentation.screens.HomeScreen
-import com.example.notesapp.presentation.screens.Screens
-import com.example.notesapp.presentation.screens.TrashScreen
+import com.example.notesapp.presentation.ui.NotesTabNavigation
+import com.example.notesapp.presentation.ui.screens.HomeScreen
+import com.example.notesapp.presentation.ui.screens.Screens
+import com.example.notesapp.presentation.ui.screens.TrashScreen
 
 @Composable
 fun NotesAppScaffold(modifier: Modifier = Modifier) {

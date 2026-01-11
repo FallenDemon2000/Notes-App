@@ -1,4 +1,4 @@
-package com.example.notesapp.presentation
+package com.example.notesapp.presentation.ui
 
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column

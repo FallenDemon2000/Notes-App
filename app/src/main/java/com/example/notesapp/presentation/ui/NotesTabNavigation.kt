@@ -1,4 +1,4 @@
-package com.example.notesapp.presentation
+package com.example.notesapp.presentation.ui
 
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.material3.Icon
@@ -15,7 +15,7 @@ import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.tooling.preview.Preview
 import androidx.navigation.NavHostController
 import androidx.navigation.compose.rememberNavController
-import com.example.notesapp.presentation.screens.Screens
+import com.example.notesapp.presentation.ui.screens.Screens
 import com.example.notesapp.presentation.ui.theme.NotesAppTheme
 
 @Composable

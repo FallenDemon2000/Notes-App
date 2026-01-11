@@ -1,4 +1,4 @@
-package com.example.notesapp.data.local
+package com.example.notesapp.data.ds
 
 import androidx.room.Database
 import androidx.room.RoomDatabase

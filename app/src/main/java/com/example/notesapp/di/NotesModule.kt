@@ -1,10 +1,10 @@
 package com.example.notesapp.di
 
 import androidx.room.Room
-import com.example.notesapp.data.local.LocalNoteRepository
-import com.example.notesapp.data.local.NoteDao
-import com.example.notesapp.data.local.NoteDatabase
-import com.example.notesapp.data.remote.NoteApiService
+import com.example.notesapp.data.repository.LocalNoteRepository
+import com.example.notesapp.data.ds.NoteDao
+import com.example.notesapp.data.ds.NoteDatabase
+import com.example.notesapp.data.ds.NoteApiService
 import com.example.notesapp.data.repository.NoteRepository
 import com.example.notesapp.data.repository.RemoteNoteRepository
 import com.example.notesapp.presentation.viewmodel.DeletedNotesViewModel
