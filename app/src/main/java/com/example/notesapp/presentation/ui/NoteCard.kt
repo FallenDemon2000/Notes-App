@@ -11,6 +11,7 @@ import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
 import com.example.notesapp.presentation.ui.theme.NotesAppTheme
@@ -24,7 +25,7 @@ fun NoteCard(
 ) {
     Card(
         colors = CardDefaults.cardColors(containerColor = Color(color.toULong())),
-        modifier = modifier,
+        modifier = modifier.testTag("NoteCard"),
     ) {
         Column(
             modifier = Modifier.padding(12.dp),
@@ -33,10 +34,12 @@ fun NoteCard(
             Text(
                 text = title,
                 style = MaterialTheme.typography.titleMedium,
+                modifier = Modifier.testTag("NoteTitleText"),
             )
             Text(
                 text = description,
                 style = MaterialTheme.typography.bodySmall,
+                modifier = Modifier.testTag("NoteDescriptionText"),
             )
         }
     }
